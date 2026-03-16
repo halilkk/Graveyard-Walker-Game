@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+guid: a668a2721684e6d4f9539e9a9430b349
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - checkpoint: {fileID: 1315475030239501192, guid: b6b6ea26caa589f42ab135d0c77bb1c8, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

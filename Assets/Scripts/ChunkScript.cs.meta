@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: a7f6fd86e6c67a742804020e2c08e797
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - barrierPrefab: {fileID: 62723266909198022, guid: d2f2d545fa1c8a24e80e7d27be537feb, type: 3}
+  - coin: {fileID: 4681019612441739710, guid: f1d272945c53e9e42bbbccb438e079c9, type: 3}
+  - soul: {fileID: 7340008478139954712, guid: 0f36bd87de897aa4f9d427f309e32fbf, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
